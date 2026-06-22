@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OREA-LINK — Web Development Booking</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@200;300;400;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="Style.css" />
+</head>
+
+<body>
+
+
+    <div id="site">
+
+
+        <a href="#booking" class="float-book" id="floatBook" aria-label="Book a project">
+            <span class="float-book-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+                </svg>
+            </span>
+            <span class="float-book-text">Book Now</span>
+        </a>
+
+
+        <nav class="site-nav">
+            <div class="nav-logo">OREA<span>-</span>LINK</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#work">Our Work</a></li>
+
+            </ul>
+        </nav>
+
+
+        <section class="hero" id="home">
+            <div class="hero-bg-grid"></div>
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-content">
+                <p class="hero-eyebrow"><span class="pulse-dot"></span> Currently Accepting New Projects</p>
+                <h1 class="hero-h1">
+                    Linking Ideas Into<br />
+                    <em>The Beauty of</em><br />
+                    <span class="gradient-text">Innovation</span>
+                </h1>
+                <button href="#booking" class="nav-cta">Book Now</button>
+                <p class="hero-body">
+                    We design and build premium web experiences that transform your vision
+                    into digital masterpieces. Every line of code, a brushstroke of innovation.
+                </p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn-primary"><span>Book a Project</span></a>
+                    <a href="#work" class="btn-ghost">View Our Work</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>120+</strong>
+                        <span>Projects Delivered</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <strong>98%</strong>
+                        <span>Client Satisfaction</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><strong>5&#9733;</strong><span>Average Rating</span></div>
+                </div>
+            </div>
+
+            <div class="code-card code-card-sm">
+                <div class="code-bar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <p>orea-link.js</p>
+                </div>
+                <div class="code-body">
+                    <p><span class="c-purple">const</span> <span class="c-gold">idea</span> = <span
+                            class="c-green">"your vision"</span>;</p>
+                    <p><span class="c-purple">const</span> <span class="c-gold">result</span> = <span
+                            class="c-blue">oreaLink</span>.<span class="c-gold">build</span>({</p>
+                    <p>&nbsp;&nbsp;innovation: <span class="c-blue">true</span>,</p>
+                    <p>});</p>
+                    <p class="c-green typed">▓ Beautiful Innovation...</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="services" id="services">
+            <div class="section-label">What We Build</div>
+            <h2 class="section-h2">Our <span class="gradient-text">Services</span></h2>
+            <p class="section-sub">Every project is a new link between your idea and the world.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#9672;</div>
+                    <h3>Website Design</h3>
+                    <p>Stunning, responsive websites crafted to captivate your audience and reflect your brand's
+                        identity with precision.</p>
+                    <div class="service-tag">From #499,000</div>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">&#11041;</div>
+                    <h3>Full-Stack Development</h3>
+                    <p>End-to-end web applications built with cutting-edge technologies — scalable, secure, and
+                        beautifully functional.</p>
+                    <div class="service-tag">From #1,274,000</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9678;</div>
+                    <h3>E-Commerce Stores</h3>
+                    <p>High-converting online stores designed to drive sales and deliver seamless shopping experiences.
+                    </p>
+                    <div class="service-tag">From #799,000</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#11039;</div>
+                    <h3>Landing Pages</h3>
+                    <p>Targeted, conversion-focused landing pages that turn visitors into loyal customers and leads.</p>
+                    <div class="service-tag">From #299,000</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9671;</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Human-centred design systems and prototypes that make digital experiences intuitive and
+                        memorable.</p>
+                    <div class="service-tag">From #399,000</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#11042;</div>
+                    <h3>Maintenance &amp; Support</h3>
+                    <p>Ongoing care, updates, and optimisation to keep your digital presence fast, secure, and evolving.
+                    </p>
+                    <div class="service-tag">From #99,000/mo</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process" id="process">
+            <div class="section-label">How It Works</div>
+            <h2 class="section-h2">From <span class="gradient-text">Idea to Launch</span></h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h3>Discovery Call</h3>
+                        <p>We listen deeply to understand your vision, goals, and requirements. Every great build starts
+                            with a great conversation.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h3>Design &amp; Prototype</h3>
+                        <p>We craft wireframes and high-fidelity designs — you see exactly what you're getting before a
+                            single line is written.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h3>Build &amp; Innovate</h3>
+                        <p>Our developers bring the design to life with clean, optimised code — linking your ideas into
+                            the beauty of innovation.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-num">04</div>
+                    <div class="step-content">
+                        <h3>Launch &amp; Support</h3>
+                        <p>We deploy, test, and monitor your project — then stay by your side with ongoing support and
+                            improvements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="work" id="portfolio-old">
+            <div class="section-label">Our Work</div>
+            <h2 class="section-h2">Built With <span class="gradient-text">Innovation</span></h2>
+            <p class="section-sub">Real projects. Real results. Every pixel crafted with purpose.</p>
+
+            <div class="work-grids">
+
+                <div class="work-card work-card-large">
+                    <div class="work-img-wrap">
+                        <img src="https://i.pinimg.com/736x/92/40/8e/92408e6e22f4d02cf2344287814ee257.jpg"
+                            alt="Developer coding on laptop — OREA-LINK project" loading="lazy" />
+                        <div class="work-overlay">
+                            <span class="work-tag">Full-Stack Development</span>
+                            <h3>Premium Web Platform</h3>
+                            <p>End-to-end build from concept to launch — linking ideas into innovation.</p>
+                        </div>
+                    </div>
+                </div><br>
+
+
+
+                <div class="work-card">
+                    <div class="work-img-wrap">
+                        <img src="https://i.pinimg.com/736x/61/e0/1f/61e01fc605db3c552a68329323d7f50f.jpg"
+                            alt="Team collaborating on digital project — OREA-LINK" loading="lazy" />
+                        <div class="work-overlay">
+                            <span class="work-tag">Brand + Web</span>
+                            <h3>Startup Launch Suite</h3>
+                            <p>Brand identity, website, and landing pages — delivered in 3 weeks.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/5b/73/dd/5b73ddb96e81d2afd90ec43cc89182f8.jpg"
+                            alt="Analytics dashboard on screen — OREA-LINK" loading="lazy" />
+                        <div class="work-overlay">
+                            <span class="work-tag">Data Dashboard</span>
+                            <h3>Analytics Platform</h3>
+                            <p>Real-time data visualisation built for scale and clarity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card work-card-wide">
+                    <div class="work-img-wrap">
+                        <img src="https://i.pinimg.com/736x/45/7a/f9/457af9ef8cbb287f69a4d8fce72ecabf.jpg"
+                            alt="Innovation team meeting — OREA-LINK" loading="lazy" />
+                        <div class="work-overlay">
+                            <span class="work-tag">Consulting + Dev</span>
+                            <h3>Enterprise Digital Transformation</h3>
+                            <p>Strategy, design, and development — one seamless partnership.</p>
+                        </div>
+                    </div>
+                </div><br>
+
+            </div>
+
+            <div class="work-cta">
+                <p>Ready to be our next success story?</p>
+                <a href="#booking" class="btn-primary"><span>Start Your Project</span></a>
+            </div>
+        </section>
+
+        <section class="our-work" id="work">
+            <div class="section-label">Portfolio Showcase</div>
+            <h2 class="section-h2">Innovation <span class="gradient-text">In Action</span></h2>
+            <p class="section-sub">Real projects. Real results. Every pixel crafted with purpose — linking ideas into
+                the
+                beauty of innovation.</p>
+
+            <div class="work-featured">
+                <div class="work-featured-img">
+                    <img src="https://i.pinimg.com/736x/ac/f0/30/acf03067d755ef7afeb45926acaec1e3.jpg"
+                        alt="Full stack SaaS web app development workspace" loading="lazy" />
+                    <div class="work-featured-badge">&#10022; Featured Project</div>
+                </div>
+                <div class="work-featured-info">
+                    <span class="work-tag-pill">Full-Stack Development</span>
+                    <h3 class="work-featured-title">DevStudio Pro</h3>
+                    <p class="work-featured-desc">A complete SaaS platform engineered from the ground up — real-time
+                        analytics dashboards, multi-auth flows, REST API integrations, and a blazing-fast React
+                        frontend.
+                        Delivered in 6 weeks.</p>
+                    <div class="work-meta-row">
+                        <div class="work-meta"><span>Timeline</span><strong>6 Weeks</strong></div>
+                        <div class="work-meta"><span>Stack</span><strong>React · Node</strong></div>
+                        <div class="work-meta"><span>Result</span><strong>+240% Speed</strong></div>
+                    </div>
+                    <a href="#booking" class="btn-primary" style="width:fit-content;margin-top:.5rem;"><span>Start
+                            Similar
+                            Project</span></a>
+                </div>
+            </div>
+
+            <div class="work-grid-neat">
+
+                <div class="work-card-neat">
+                    <div class="work-card-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/11/a6/87/11a6879933a67e3a5cd3e87543e9bb53.jpg"
+                            alt="E-Commerce online store design" loading="lazy" />
+                        <div class="work-card-overlay">
+                            <a href="#booking" class="work-overlay-btn">Book This Style</a>
+                        </div>
+                        <span class="work-card-pill">E-Commerce</span>
+                    </div>
+                    <div class="work-card-body">
+                        <h4>LuxShop Online Store</h4>
+                        <p>Custom cart, Paystack gateway, live inventory — mobile-first and conversion optimised.</p>
+                        <div class="work-card-stats">
+                            <span class="wstat green">&#9650; 3x Conversion</span>
+                            <span class="wstat gold">; 4 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="work-card-neat">
+                    <div class="work-card-img-wrap">
+                        <img src="https://i.pinimg.com/736x/b1/55/af/b155af78b8a4fe1a5361d8332e548296.jpg"
+                            alt="E-Commerce online store design" loading="lazy" />
+                        <div class="work-card-overlay">
+                            <a href="#booking" class="work-overlay-btn">Book This Style</a>
+                        </div>
+                        <span class="work-card-pill">E-Commerce</span>
+                    </div>
+                    <div class="work-card-body">
+                        <h4>SwiftCart Digital Store</h4>
+                        <p>Seamless checkout, Flutterwave gateway, real-time stock — mobile-first and growth driven.</p>
+                        <div class="work-card-stats">
+                            <span class="wstat green">&#9650;▲ 2.5x Sales Boost</span>
+                            <span class="wstat gold">; 8 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="work-card-neat">
+                    <div class="work-card-img-wrap">
+                        <img src="https://i.pinimg.com/736x/96/d1/cc/96d1cc416bfc7a2a0a16feb235f1defa.jpg"
+                            alt="Professional website development coding laptop" loading="lazy" />
+                        <div class="work-card-overlay">
+                            <a href="#booking" class="work-overlay-btn">Book This Style</a>
+                        </div>
+                        <span class="work-card-pill">Website Design</span>
+                    </div>
+                    <div class="work-card-body">
+                        <h4>Creative Agency Site</h4>
+                        <p>Award-worthy portfolio with GSAP animations, smooth scroll, and CMS integration.</p>
+                        <div class="work-card-stats">
+                            <span class="wstat green">&#9733; 5-Star Review</span>
+                            <span class="wstat gold">; 2 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="work-grid-wide">
+
+                <div class="work-card-neat">
+                    <div class="work-card-img-wrap tall">
+                        <img src="https://i.pinimg.com/736x/96/d1/cc/96d1cc416bfc7a2a0a16feb235f1defa.jpg"
+                            alt="Professional website development coding laptop" loading="lazy" />
+                        <div class="work-card-overlay">
+                            <a href="#booking" class="work-overlay-btn">Book This Style</a>
+                        </div>
+                        <span class="work-card-pill">Landing Page</span>
+                    </div>
+                    <div class="work-card-body">
+                        <h4>LaunchPad Agency</h4>
+                        <p>High-converting launch page with A/B tested CTAs, email capture, and cinematic video hero
+                            section.</p>
+                        <div class="work-card-stats">
+                            <span class="wstat green">&#9650; 3x Lead Generation</span>
+                            <span class="wstat gold">; 1 Week</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card-neat">
+                    <div class="work-card-img-wrap tall">
+                        <img src="https://i.pinimg.com/736x/cd/72/c8/cd72c86ec80c621cbee01eee045e3020.jpg"
+                            alt="Brand identity luxury web design" loading="lazy" />
+                        <div class="work-card-overlay">
+                            <a href="#booking" class="work-overlay-btn">Book This Style</a>
+                        </div>
+                        <span class="work-card-pill">Brand + Web</span>
+                    </div>
+                    <div class="work-card-body">
+                        <h4>Luxe Brand Identity</h4>
+                        <p>Full brand identity paired with a luxury website — logo, type system, motion design, and a
+                            premium reveal animation.</p>
+                        <div class="work-card-stats">
+                            <span class="wstat green">&#9650; +180% Brand Recognition</span>
+                            <span class="wstat gold">; 5 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="work-cta-strip">
+                <div class="work-cta-strip-left">
+                    <h3>Ready to be our next success story?</h3>
+                    <p>Linking your idea into the beauty of innovation — starting today.</p>
+                </div>
+                <a href="#booking" class="btn-primary"><span>Book Your Project</span></a>
+            </div>
+
+        </section>
+
+        <section class="booking" id="booking">
+            <video src="https://pin.it/5yYiVDLTF" autoplay muted loop></video>
+            <div class="booking-glow"></div>
+            <div class="section-label">Get Started</div>
+            <h2 class="section-h2">Book Your <span class="gradient-text">Project</span></h2>
+            <p class="section-sub">Ready to link your idea into innovation? Fill in the form and we'll be in touch
+                within 24
+                hours.</p>
+            <div class="booking-wrap">
+                <div class="booking-info">
+                    <h3>Why Choose OREA-LINK?</h3>
+                    <ul class="booking-perks">
+                        <li><span class="perk-icon">&#10022;</span> Free initial consultation</li>
+                        <li><span class="perk-icon">&#10022;</span> Transparent pricing — no hidden fees</li>
+                        <li><span class="perk-icon">&#10022;</span> Dedicated project manager</li>
+                        <li><span class="perk-icon">&#10022;</span> On-time delivery guaranteed</li>
+                        <li><span class="perk-icon">&#10022;</span> 30-day post-launch support included</li>
+                        <li><span class="perk-icon">&#10022;</span> Full ownership of your code &amp; assets</li>
+                    </ul>
+                    <div class="booking-motto">
+                        <div class="motto-line"></div>
+                        <p>"Where Ideas Meet Innovation"</p>
+                        <div class="motto-line"></div>
+                    </div>
+                </div>
+                <div class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" />
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com" />
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Service Needed</label>
+                            <select id="serviceSelect" aria-label="Select a service">
+                                <option value="">Select a service...</option>
+                                <option>Website Design</option>
+                                <option>Full-Stack Development</option>
+                                <option>E-Commerce Store</option>
+                                <option>Landing Page</option>
+                                <option>UI/UX Design</option>
+                                <option>Maintenance &amp; Support</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Budget Range</label>
+                            <select id="budgetSelect" aria-label="Select budget range">
+                                <option value="">Select budget...</option>
+                                <option>#250,000 – #500,000</option>
+                                <option>#500,000 – #1,000,000</option>
+                                <option>#1,000,000 – #3,000,000</option>
+                                <option>#3,000,000+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group full">
+                        <label>Tell Us About Your Project</label>
+                        <textarea placeholder="Describe your idea, goals, and any specific requirements..."></textarea>
+                    </div>
+                    <button class="btn-submit" id="submitBtn" aria-label="Send booking request">
+                        <span>Send Booking Request</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                    <p class="form-note">&#10022; We respond within 24 hours &middot; No commitment required</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">OREA<span>-</span>LINK</div>
+                    <p>Linking Ideas Into The Beauty of Innovation.</p>
+                    <p class="footer-motto">Where Ideas Meet Innovation</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#">Website Design</a>
+                    <a href="#">Full-Stack Dev</a>
+                    <a href="#">E-Commerce</a>
+                    <a href="#">Landing Pages</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Our Work</a>
+                    <a href="#">Process</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-connect-bar">
+                <p class="footer-connect-label">Connect With Us</p>
+                <div class="footer-social-row">
+
+                    <a href="#" class="social-btn" aria-label="Instagram">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">Instagram</span>
+                    </a>
+
+                    <a href="#" class="social-btn" aria-label="LinkedIn">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">LinkedIn</span>
+                    </a>
+
+                    <a href="#" class="social-btn" aria-label="Twitter / X">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">Twitter / X</span>
+                    </a>
+
+                    <a href="#" class="social-btn" aria-label="GitHub">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">GitHub</span>
+                    </a>
+
+                    <a href="#" class="social-btn" aria-label="WhatsApp">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">WhatsApp</span>
+                    </a>
+
+                    <a href="#" class="social-btn" aria-label="YouTube">
+                        <span class="social-btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none"
+                                    fill="currentColor" />
+                            </svg>
+                        </span>
+                        <span class="social-btn-label">YouTube</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 OREA-LINK. All rights reserved.</p>
+                <p class="footer-bottom-motto">Where Ideas Meet Innovation</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <div id="paymentOverlay" class="pay-overlay" role="dialog" aria-modal="true" aria-label="Choose Payment Method">
+        <div class="pay-modal">
+
+            <div class="pay-header">
+                <div class="pay-header-left">
+                    <div class="pay-logo">OREA<span>-</span>LINK</div>
+                    <p class="pay-subtitle">Complete Your Booking</p>
+                </div>
+                <button class="pay-close" id="payClose" aria-label="Close">&times;</button>
+            </div>
+
+            <div class="pay-summary">
+                <div class="pay-summary-item">
+                    <span class="pay-summary-label">Client</span>
+                    <span class="pay-summary-val" id="payName">—</span>
+                </div>
+                <div class="pay-summary-divider"></div>
+                <div class="pay-summary-item">
+                    <span class="pay-summary-label">Service</span>
+                    <span class="pay-summary-val" id="payService">—</span>
+                </div>
+                <div class="pay-summary-divider"></div>
+                <div class="pay-summary-item">
+                    <span class="pay-summary-label">Budget</span>
+                    <span class="pay-summary-val" id="payBudget">—</span>
+                </div>
+            </div>
+
+            <div class="pay-steps">
+                <div class="pay-step active" id="step1dot"><span>1</span> Choose Method</div>
+                <div class="pay-step-line"></div>
+                <div class="pay-step" id="step2dot"><span>2</span> Enter Details</div>
+                <div class="pay-step-line"></div>
+                <div class="pay-step" id="step3dot"><span>3</span> Confirm</div>
+            </div>
+
+            <div class="pay-panel" id="panelChoose">
+                <p class="pay-panel-title">Select a payment method</p>
+                <div class="pay-methods">
+
+                    <div class="pay-method-card" id="methodCard" onclick="selectMethod('card')">
+                        <div class="pay-method-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="1" y="4" width="22" height="16" rx="3" />
+                                <line x1="1" y1="10" x2="23" y2="10" />
+                            </svg>
+                        </div>
+                        <div class="pay-method-info">
+                            <strong>Credit / Debit Card</strong>
+                            <span>Visa, Mastercard, Verve</span>
+                        </div>
+                        <div class="pay-method-check">&#10003;</div>
+                    </div>
+
+                    <div class="pay-method-card" id="methodPaypal" onclick="selectMethod('paypal')">
+                        <div class="pay-method-icon pay-pp">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z" />
+                            </svg>
+                        </div>
+                        <div class="pay-method-info">
+                            <strong>PayPal</strong>
+                            <span>Pay via your PayPal account</span>
+                        </div>
+                        <div class="pay-method-check">&#10003;</div>
+                    </div>
+
+                    <div class="pay-method-card" id="methodBank" onclick="selectMethod('bank')">
+                        <div class="pay-method-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 10v11M12 10v11M16 10v11" />
+                            </svg>
+                        </div>
+                        <div class="pay-method-info">
+                            <strong>Bank Transfer</strong>
+                            <span>Direct wire / USSD transfer</span>
+                        </div>
+                        <div class="pay-method-check">&#10003;</div>
+                    </div>
+
+                </div>
+                <button class="pay-btn-next" id="btnNext" aria-label="Continue to next step"
+                    onclick="goToStep2()">Continue <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg></button>
+            </div>
+
+            <div class="pay-panel hidden" id="panelDetails">
+
+                <div id="detailsCard">
+                    <p class="pay-panel-title">Enter card details</p>
+                    <div class="pay-field">
+                        <label>Cardholder Name</label>
+                        <input type="text" placeholder="John Doe" id="cardName" />
+                    </div>
+                    <div class="pay-field">
+                        <label>Card Number</label>
+                        <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" id="cardNum"
+                            oninput="fmtCard(this)" />
+                    </div>
+                    <div class="pay-field-row">
+                        <div class="pay-field">
+                            <label>Expiry</label>
+                            <input type="text" placeholder="MM / YY" maxlength="7" id="cardExp"
+                                oninput="fmtExp(this)" />
+                        </div>
+                        <div class="pay-field">
+                            <label>CVV</label>
+                            <input type="text" placeholder="···" maxlength="4" id="cardCvv" />
+                        </div>
+                    </div>
+                    <div class="pay-card-logos">
+                        <span class="card-logo visa">VISA</span>
+                        <span class="card-logo mc">MC</span>
+                        <span class="card-logo verve">VERVE</span>
+                    </div>
+                </div>
+
+                <div id="detailsPaypal" class="hidden">
+                    <p class="pay-panel-title">PayPal</p>
+                    <div class="pay-paypal-box">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="#003087">
+                            <path
+                                d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z" />
+                        </svg>
+                        <p>You will be redirected to PayPal to complete your payment securely.</p>
+                        <div class="pay-field">
+                            <label>PayPal Email</label>
+                            <input type="email" placeholder="you@paypal.com" id="ppEmail" />
+                        </div>
+                    </div>
+                </div>
+
+                <div id="detailsBank" class="hidden">
+                    <p class="pay-panel-title">Bank Transfer Details</p>
+                    <div class="pay-bank-box">
+                        <div class="pay-bank-row"><span>Bank Name</span><strong>OREA-LINK Bank</strong></div>
+                        <div class="pay-bank-row"><span>Account Name</span><strong>OREA-LINK Ltd</strong></div>
+                        <div class="pay-bank-row"><span>Account Number</span><strong>0123456789</strong></div>
+                        <div class="pay-bank-row"><span>Sort Code</span><strong>00-00-00</strong></div>
+                        <div class="pay-bank-row"><span>Reference</span><strong id="bankRef">OL-000000</strong></div>
+                    </div>
+                    <p class="pay-bank-note">&#10022; Transfer your agreed project amount and use your name as the
+                        reference. Send proof of payment to <em>pay@orea-link.com</em></p>
+                </div>
+
+                <div class="pay-btn-row">
+                    <button class="pay-btn-back" onclick="goToStep1()">&#8592; Back</button>
+                    <button class="pay-btn-next" onclick="goToStep3()">Review &amp; Confirm <svg width="14" height="14"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg></button>
+                </div>
+            </div>
+
+            <div class="pay-panel hidden" id="panelConfirm">
+                <p class="pay-panel-title">Confirm your booking</p>
+                <div class="pay-confirm-box">
+                    <div class="pay-confirm-row"><span>Name</span><strong id="confName">—</strong></div>
+                    <div class="pay-confirm-row"><span>Email</span><strong id="confEmail">—</strong></div>
+                    <div class="pay-confirm-row"><span>Service</span><strong id="confService">—</strong></div>
+                    <div class="pay-confirm-row"><span>Budget</span><strong id="confBudget">—</strong></div>
+                    <div class="pay-confirm-row"><span>Payment</span><strong id="confMethod">—</strong></div>
+                </div>
+                <div class="pay-secure-badge">&#128274; Secured &nbsp;·&nbsp; SSL Encrypted &nbsp;·&nbsp; OREA-LINK
+                </div>
+                <div class="pay-btn-row">
+                    <button class="pay-btn-back" onclick="goToStep2()">&#8592; Back</button>
+                    <button class="pay-btn-confirm" id="btnConfirm" aria-label="Confirm and send booking"
+                        onclick="confirmPayment()">
+                        <span id="confirmLabel">Confirm &amp; Send Booking</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="pay-panel hidden" id="panelSuccess">
+                <div class="pay-success">
+                    <div class="pay-success-icon">&#10003;</div>
+                    <h3>Booking Confirmed!</h3>
+                    <p>Thank you, <span id="successName">—</span>. Your booking request and payment details have been
+                        received.</p>
+                    <p class="pay-success-note">We'll be in touch within 24 hours to finalise your project.</p>
+                    <button class="pay-btn-next" onclick="closeModal()" style="margin-top:1.5rem;">Close &amp;
+                        Done</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
